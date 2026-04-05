@@ -54,17 +54,19 @@ namespace Employees
 
         // Methods
 
-        public void GiveBonus (float amount)
+        // This method can be overridden by a derived class, because I used "virtual".
+        public virtual void GiveBonus (float amount)
         {
-            currPay += amount;
+            Pay += amount;
         }
 
-        public void DisplayStats()
+        public virtual void DisplayStats()
         {
             Console.WriteLine("Name: {0}", empName);
             Console.WriteLine("ID: {0}", empId);
             Console.WriteLine("Pay: {0}", currPay);
             Console.WriteLine("Age: {0}", empAge);
+            Console.WriteLine("SSN: {0}", SocialSecurityNumber);
         }
         
     }
